@@ -1,4 +1,5 @@
 **A creative specialist with diverse experience**
+
 **Excellent command of English**
 
 ![](https://github.com/Maria-Volkova-Tula/CV/blob/main/avatar_small.jpg)
@@ -10,6 +11,8 @@
 
 [Work Experience](#work-experience)
 
+[References](#references)
+
 [Contacts](#tel-7-910-558-44-59)
 
 ## Computer Skills
@@ -18,13 +21,16 @@
 * Google Forms
 * Google Docs
 * Google Sheets
+* Tables generator
+
 * Tilda
-* MS Office
+* MS Office (Word, Excel, Power Point, Visio)
 * Manychat
 * Livedune
 * Adinblog
 * FB Ads Manager
 * Telegra.ph
+
 
 ## Education
 * 2000-2006
@@ -92,6 +98,14 @@ Technical Writing at Udemy
 - translating/interpreting
 - maintaining database of freelance translators, allocating orders, progress control
 - writing articles for Delovye Vesti newspaper
+
+## References
+| Name              | What I was in charge for                       | Links                               | Phone            |
+|-------------------|------------------------------------------------|-------------------------------------|------------------|
+| Elena Kravchenko  | content, FB and Instagram ads, reels, AR masks | www.instagram.com/polza.36          | +7 950 764 7091  |
+|                   |                                                | https://t.me/polza36                |                  |
+| Anna Holzer       | web-page, content, FB ads                      | https://www.centremassotherapie.ch/ | +41 76 490 13 26 |
+| Ekaterina Myskina | FB and Instagram ads                           | https://instagram.com/_i_teach.kids | +7 915 009-72-57 |
 
 ## Contacts
 ###### Tel: +7-910-558-44-59
