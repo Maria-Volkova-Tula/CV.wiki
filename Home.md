@@ -4,9 +4,21 @@
 
 ![](https://github.com/Maria-Volkova-Tula/CV/blob/main/avatar_small.jpg)
 
-[ostrovsokrov71@gmail.com](mailto:ostrovsokrov71@gmail.com)
+### Contents
+[Contacts](#) 
+
+https://github.com/Maria-Volkova-Tula/CV/wiki/Home/_edit#tel-7-910-558-44-59
+
+https://github.com/Maria-Volkova-Tula/CV/wiki/Home/_edit#computer-skills
+
+https://github.com/Maria-Volkova-Tula/CV/wiki/Home/_edit#education
+
+https://github.com/Maria-Volkova-Tula/CV/wiki/Home/_edit#work-experience
+
 ###### Tel: +7-910-558-44-59
 ###### Tg: @Maria_V_71
+[ostrovsokrov71@gmail.com](mailto:ostrovsokrov71@gmail.com)
+
 
 ## Computer Skills
 
