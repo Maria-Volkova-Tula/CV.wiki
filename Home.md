@@ -2,7 +2,7 @@
 **A creative specialist with diverse experience**
 **Excellent command of English**
 
-![Hi!](https://github.com/Maria-Volkova-Tula/CV/commits?author=Maria-Volkova-Tula)
+![](https://github.com/Maria-Volkova-Tula/CV/blob/main/avatar_small.jpg)
 
 [ostrovsokrov71@gmail.com](mailto:ostrovsokrov71@gmail.com)
 ###### Tel: +7-910-558-44-59
