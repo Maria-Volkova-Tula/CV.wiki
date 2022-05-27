@@ -1,4 +1,3 @@
-# Maria Volkova
 **A creative specialist with diverse experience**
 **Excellent command of English**
 
