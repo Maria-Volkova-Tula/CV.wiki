@@ -4,21 +4,14 @@
 
 ![](https://github.com/Maria-Volkova-Tula/CV/blob/main/avatar_small.jpg)
 
-### Contents
-[Contacts](#) 
+### Table of Contents
+[Computer skills](#computer-skills) 
 
-https://github.com/Maria-Volkova-Tula/CV/wiki/Home/_edit#tel-7-910-558-44-59
+[Education](#education)
 
-https://github.com/Maria-Volkova-Tula/CV/wiki/Home/_edit#computer-skills
+[Work Experience](#work-experience)
 
-https://github.com/Maria-Volkova-Tula/CV/wiki/Home/_edit#education
-
-https://github.com/Maria-Volkova-Tula/CV/wiki/Home/_edit#work-experience
-
-###### Tel: +7-910-558-44-59
-###### Tg: @Maria_V_71
-[ostrovsokrov71@gmail.com](mailto:ostrovsokrov71@gmail.com)
-
+[Contacts](#tel-7-910-558-44-59)
 
 ## Computer Skills
 
@@ -100,3 +93,8 @@ Technical Writing at Udemy
 - translating/interpreting
 - maintaining database of freelance translators, allocating orders, progress control
 - writing articles for Delovye Vesti newspaper
+
+## Contacts
+###### Tel: +7-910-558-44-59
+###### Tg: @Maria_V_71
+[ostrovsokrov71@gmail.com](mailto:ostrovsokrov71@gmail.com)
