@@ -22,7 +22,9 @@
 * Google Docs
 * Google Sheets
 * Tables generator
-
+* Typora
+* Auto-open markdown preview
+* Gitbook
 * Tilda
 * MS Office (Word, Excel, Power Point, Visio)
 * Manychat
